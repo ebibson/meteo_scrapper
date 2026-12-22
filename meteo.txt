@@ -1,4 +1,4 @@
-05:22
--1°C Celsius
-Le ciel sera ensoleillé.  La température maximale sera de 12°.
-Globalement clair
+12:39
+12°C Celsius
+Le ciel sera ensoleillé.  La température maximale sera de 13°.
+Ensoleillé
